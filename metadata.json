@@ -1,0 +1,5 @@
+{
+  "name": "The Custom Cinema",
+  "description": "A personalized movie discovery and tracking tool to find new releases, hidden gems, and manage your favorite movies and TV shows using The Movie Database (TMDb) API.",
+  "requestFramePermissions": []
+}
